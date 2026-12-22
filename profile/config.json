@@ -1,0 +1,65 @@
+{
+  "username": "arjunrk-test",
+  "name": "ARJUN",
+  "role": "QA Engineer",
+  "location": "Chennai, India",
+  "about": [
+    { "message": "building Automation Studio, AI test automation in one place", "when": "now" },
+    { "message": "learning Mendix security", "when": "this week" },
+    { "message": "shipped Manavizha.com", "when": "last month" },
+    { "message": "init: started with my portfolio", "when": "2023" }
+  ],
+  "stack": [
+    "HTML5", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Tailwind CSS",
+    "Supabase", "PostgreSQL", "Firebase", "Vite", "Rust", "Tauri", "Git", "Selenium"
+  ],
+  "projects": [
+    {
+      "name": "manavizha",
+      "link": "https://github.com/arjunrk-test/manavizha",
+      "description": "A matrimonial site for South Indians, with verified profiles, horoscope tools and daily recommendations.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "supabase", "matrimony"]
+    },
+    {
+      "name": "onestoplease.shop",
+      "link": "https://github.com/arjunrk-test/onestoplease.shop",
+      "description": "A rental platform for getting what you need on lease instead of buying it.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "supabase", "rentals"]
+    },
+    {
+      "name": "automation-studio",
+      "link": "https://github.com/arjunrk-test",
+      "description": "Automation testing using AI, all in one place, as a desktop app.",
+      "language": "Rust",
+      "tags": ["tauri", "react", "testing"]
+    },
+    {
+      "name": "code-compiler",
+      "link": "https://github.com/arjunrk-test/code-compiler-next",
+      "description": "A starter project: an online editor where you can write and run code in 14 languages.",
+      "language": "JavaScript",
+      "tags": ["nextjs", "monaco", "compiler"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/arjunsaravanan_/" },
+    { "label": "GitHub", "url": "https://github.com/arjunrk-test" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/arjunrk-dev/" },
+    { "label": "Email", "url": "mailto:arjunrk.dev@gmail.com" }
+  ],
+  "portrait": {
+    "crop": { "left": 60, "top": 75, "size": 480 },
+    "outline": [
+      [106,205],[125,170],[162,143],[200,118],[240,103],[285,98],[335,98],[380,110],[425,123],[450,153],
+      [478,188],[490,245],[484,300],[474,360],[458,412],[442,442],[490,473],[540,498],[590,520],[600,560],
+      [600,620],[215,620],[245,585],[278,568],[272,530],[256,488],[200,496],[166,487],[147,452],[158,415],
+      [145,392],[142,372],[136,350],[154,316],[156,288],[142,270],[114,244]
+    ]
+  },
+  "colours": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
